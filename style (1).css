@@ -1,0 +1,44 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&display=swap");
+:root { --daun:#0f3d2e; --kunyit:#ffb81c; --cabai:#d7381f; --nasi:#fffdf6; --teks:#16261f; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:"Bricolage Grotesque",sans-serif; background:var(--nasi); color:var(--teks); line-height:1.6; }
+header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; padding:16px 6%; background:var(--daun); color:#fff; }
+header strong { font-size:1.5rem; font-weight:800; }
+nav a { display:inline-block; color:#fff; text-decoration:none; padding:6px 12px; border-bottom:3px solid transparent; }
+nav a:hover { border-color:var(--kunyit); }
+main { max-width:1040px; min-height:70vh; margin:auto; padding:28px 5%; }
+h1, h2, h3 { line-height:1.1; font-weight:800; }
+h2 { font-size:2.2rem; }
+.hero { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:32px; background:var(--daun); color:#fff; padding:48px 36px; border-radius:28px; }
+.hero > div:first-child { flex:1 1 300px; }
+.hero h1 { font-size:clamp(2.2rem,6vw,4rem); margin:0; }
+/* Ilustrasi nasi kotak dari CSS */
+.kotak { display:grid; grid-template-columns:1.3fr 1fr; gap:10px; width:260px; height:220px; margin:auto; padding:14px; background:#fff; border-radius:24px; transform:rotate(6deg); box-shadow:0 20px 40px #0006; }
+.kotak i { border-radius:14px; background:#f3ead2; }
+.kotak i:first-child { grid-row:span 3; border-radius:80px 80px 20px 20px; background:var(--kunyit); }
+.kotak i:nth-child(2) { background:var(--cabai); }
+.kotak i:nth-child(3) { background:#4f8a3c; }
+.kotak i:nth-child(4) { background:#8a4b22; }
+.cara { display:flex; flex-wrap:wrap; gap:12px; padding:0; list-style-position:inside; font-weight:700; }
+.cara li { flex:1 1 220px; padding:16px; background:#fff0c9; border-radius:16px; }
+.alat { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:24px; }
+.alat > * { flex:1 1 220px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; }
+article { background:#fff; border:2px solid #e8e2cf; border-radius:20px; padding:20px; margin-bottom:14px; }
+.grid article { display:flex; flex-direction:column; margin:0; transition:.2s; }
+.grid article::before { content:""; height:12px; width:64px; border-radius:9px; background:var(--kunyit); }
+.grid article:nth-child(even)::before { background:var(--cabai); }
+.grid article:hover { border-color:var(--daun); box-shadow:6px 6px 0 var(--daun); }
+.harga { font-size:1.4rem; font-weight:800; color:var(--cabai); margin-top:auto; }
+form { background:#fff; border:2px solid var(--daun); border-radius:24px; padding:24px; max-width:640px; }
+label { display:block; margin-top:14px; font-weight:700; }
+input, select, textarea { width:100%; padding:12px; font:inherit; background:#fff; border:2px solid #cfd6d0; border-radius:12px; }
+input:focus, select:focus, textarea:focus { outline:3px solid var(--kunyit); }
+button, .tombol { display:inline-block; text-align:center; background:var(--kunyit); color:var(--teks); border:0; border-radius:99px; padding:12px 26px; font:700 1rem "Bricolage Grotesque",sans-serif; text-decoration:none; cursor:pointer; }
+button:hover, .tombol:hover { filter:brightness(1.1); }
+button.hapus, #error { background:var(--cabai); color:#fff; }
+#error { padding:10px 14px; border-radius:12px; list-style-position:inside; }
+#error:empty { display:none; }
+#ringkasan { background:var(--daun); color:#fff; border-radius:14px; padding:16px; margin:18px 0; }
+footer { text-align:center; padding:24px; background:var(--daun); color:#fff; }
+@media (prefers-reduced-motion:reduce) { .grid article { transition:none; } }
